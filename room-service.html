@@ -91,11 +91,210 @@
           </div>
 
           <h2 class="visually-hidden">Menu</h2>
-          <!-- Menu items are added by js/room-service.js from one data list -->
-          <section role="tabpanel" id="panel-breakfast" aria-labelledby="tab-breakfast" tabindex="0"><div class="menu-grid" data-category="breakfast"></div></section>
-          <section role="tabpanel" id="panel-mains" aria-labelledby="tab-mains" tabindex="0" hidden><div class="menu-grid" data-category="mains"></div></section>
-          <section role="tabpanel" id="panel-drinks" aria-labelledby="tab-drinks" tabindex="0" hidden><div class="menu-grid" data-category="drinks"></div></section>
-          <section role="tabpanel" id="panel-desserts" aria-labelledby="tab-desserts" tabindex="0" hidden><div class="menu-grid" data-category="desserts"></div></section>
+          <!-- Menu cards are generated from the MENU list in js/room-service.js -->
+          <section role="tabpanel" id="panel-breakfast" aria-labelledby="tab-breakfast" tabindex="0"><div class="menu-grid" data-category="breakfast">
+              <article class="menu-item" data-id="b1">
+                <h3>Sri Lankan breakfast</h3>
+                <span class="price">LKR 2,400</span>
+                <p>String hoppers, dhal curry, pol sambol and a fried egg</p>
+                <div class="item-foot">
+                  <span class="diet">Can be vegan</span>
+                  <div class="qty" role="group" aria-label="Quantity of Sri Lankan breakfast">
+                    <button type="button" data-change="-1" aria-label="Remove one Sri Lankan breakfast">&minus;</button>
+                    <output aria-live="polite" id="qty-b1">0</output>
+                    <button type="button" data-change="1" aria-label="Add one Sri Lankan breakfast">+</button>
+                  </div>
+                </div>
+              </article>
+              <article class="menu-item" data-id="b2">
+                <h3>Hill country pancakes</h3>
+                <span class="price">LKR 1,900</span>
+                <p>Kithul treacle, banana and buffalo curd</p>
+                <div class="item-foot">
+                  <span class="diet">Vegetarian</span>
+                  <div class="qty" role="group" aria-label="Quantity of Hill country pancakes">
+                    <button type="button" data-change="-1" aria-label="Remove one Hill country pancakes">&minus;</button>
+                    <output aria-live="polite" id="qty-b2">0</output>
+                    <button type="button" data-change="1" aria-label="Add one Hill country pancakes">+</button>
+                  </div>
+                </div>
+              </article>
+              <article class="menu-item" data-id="b3">
+                <h3>Egg hoppers (3)</h3>
+                <span class="price">LKR 1,600</span>
+                <p>Crisp bowl-shaped hoppers with lunu miris</p>
+                <div class="item-foot">
+                  <span class="diet"></span>
+                  <div class="qty" role="group" aria-label="Quantity of Egg hoppers (3)">
+                    <button type="button" data-change="-1" aria-label="Remove one Egg hoppers (3)">&minus;</button>
+                    <output aria-live="polite" id="qty-b3">0</output>
+                    <button type="button" data-change="1" aria-label="Add one Egg hoppers (3)">+</button>
+                  </div>
+                </div>
+              </article>
+              <article class="menu-item" data-id="b4">
+                <h3>Fresh fruit plate</h3>
+                <span class="price">LKR 1,400</span>
+                <p>Papaya, pineapple, rambutan and passion fruit</p>
+                <div class="item-foot">
+                  <span class="diet">Vegan</span>
+                  <div class="qty" role="group" aria-label="Quantity of Fresh fruit plate">
+                    <button type="button" data-change="-1" aria-label="Remove one Fresh fruit plate">&minus;</button>
+                    <output aria-live="polite" id="qty-b4">0</output>
+                    <button type="button" data-change="1" aria-label="Add one Fresh fruit plate">+</button>
+                  </div>
+                </div>
+              </article>
+            </div></section>
+          <section role="tabpanel" id="panel-mains" aria-labelledby="tab-mains" tabindex="0" hidden><div class="menu-grid" data-category="mains">
+              <article class="menu-item" data-id="m1">
+                <h3>Rice and curry</h3>
+                <span class="price">LKR 3,200</span>
+                <p>Five vegetable curries, papadam, chicken or fish</p>
+                <div class="item-foot">
+                  <span class="diet"></span>
+                  <div class="qty" role="group" aria-label="Quantity of Rice and curry">
+                    <button type="button" data-change="-1" aria-label="Remove one Rice and curry">&minus;</button>
+                    <output aria-live="polite" id="qty-m1">0</output>
+                    <button type="button" data-change="1" aria-label="Add one Rice and curry">+</button>
+                  </div>
+                </div>
+              </article>
+              <article class="menu-item" data-id="m2">
+                <h3>Chicken kottu roti</h3>
+                <span class="price">LKR 2,500</span>
+                <p>Chopped roti, vegetables, egg and curry gravy</p>
+                <div class="item-foot">
+                  <span class="diet"></span>
+                  <div class="qty" role="group" aria-label="Quantity of Chicken kottu roti">
+                    <button type="button" data-change="-1" aria-label="Remove one Chicken kottu roti">&minus;</button>
+                    <output aria-live="polite" id="qty-m2">0</output>
+                    <button type="button" data-change="1" aria-label="Add one Chicken kottu roti">+</button>
+                  </div>
+                </div>
+              </article>
+              <article class="menu-item" data-id="m3">
+                <h3>Jackfruit curry</h3>
+                <span class="price">LKR 2,600</span>
+                <p>Young jackfruit in roasted coconut with red rice</p>
+                <div class="item-foot">
+                  <span class="diet">Vegan</span>
+                  <div class="qty" role="group" aria-label="Quantity of Jackfruit curry">
+                    <button type="button" data-change="-1" aria-label="Remove one Jackfruit curry">&minus;</button>
+                    <output aria-live="polite" id="qty-m3">0</output>
+                    <button type="button" data-change="1" aria-label="Add one Jackfruit curry">+</button>
+                  </div>
+                </div>
+              </article>
+              <article class="menu-item" data-id="m4">
+                <h3>Club sandwich</h3>
+                <span class="price">LKR 2,300</span>
+                <p>Grilled chicken, egg, tomato and fries</p>
+                <div class="item-foot">
+                  <span class="diet"></span>
+                  <div class="qty" role="group" aria-label="Quantity of Club sandwich">
+                    <button type="button" data-change="-1" aria-label="Remove one Club sandwich">&minus;</button>
+                    <output aria-live="polite" id="qty-m4">0</output>
+                    <button type="button" data-change="1" aria-label="Add one Club sandwich">+</button>
+                  </div>
+                </div>
+              </article>
+            </div></section>
+          <section role="tabpanel" id="panel-drinks" aria-labelledby="tab-drinks" tabindex="0" hidden><div class="menu-grid" data-category="drinks">
+              <article class="menu-item" data-id="d1">
+                <h3>Pot of Uva black tea</h3>
+                <span class="price">LKR 800</span>
+                <p>Grown 20 km from the hotel</p>
+                <div class="item-foot">
+                  <span class="diet">Vegan</span>
+                  <div class="qty" role="group" aria-label="Quantity of Pot of Uva black tea">
+                    <button type="button" data-change="-1" aria-label="Remove one Pot of Uva black tea">&minus;</button>
+                    <output aria-live="polite" id="qty-d1">0</output>
+                    <button type="button" data-change="1" aria-label="Add one Pot of Uva black tea">+</button>
+                  </div>
+                </div>
+              </article>
+              <article class="menu-item" data-id="d2">
+                <h3>King coconut</h3>
+                <span class="price">LKR 700</span>
+                <p>Served chilled in the shell</p>
+                <div class="item-foot">
+                  <span class="diet">Vegan</span>
+                  <div class="qty" role="group" aria-label="Quantity of King coconut">
+                    <button type="button" data-change="-1" aria-label="Remove one King coconut">&minus;</button>
+                    <output aria-live="polite" id="qty-d2">0</output>
+                    <button type="button" data-change="1" aria-label="Add one King coconut">+</button>
+                  </div>
+                </div>
+              </article>
+              <article class="menu-item" data-id="d3">
+                <h3>Fresh lime soda</h3>
+                <span class="price">LKR 900</span>
+                <p>Sweet, salted or mixed</p>
+                <div class="item-foot">
+                  <span class="diet">Vegan</span>
+                  <div class="qty" role="group" aria-label="Quantity of Fresh lime soda">
+                    <button type="button" data-change="-1" aria-label="Remove one Fresh lime soda">&minus;</button>
+                    <output aria-live="polite" id="qty-d3">0</output>
+                    <button type="button" data-change="1" aria-label="Add one Fresh lime soda">+</button>
+                  </div>
+                </div>
+              </article>
+              <article class="menu-item" data-id="d4">
+                <h3>Ceylon arrack sour</h3>
+                <span class="price">LKR 2,200</span>
+                <p>Coconut arrack, lime, egg white</p>
+                <div class="item-foot">
+                  <span class="diet">Contains alcohol</span>
+                  <div class="qty" role="group" aria-label="Quantity of Ceylon arrack sour">
+                    <button type="button" data-change="-1" aria-label="Remove one Ceylon arrack sour">&minus;</button>
+                    <output aria-live="polite" id="qty-d4">0</output>
+                    <button type="button" data-change="1" aria-label="Add one Ceylon arrack sour">+</button>
+                  </div>
+                </div>
+              </article>
+            </div></section>
+          <section role="tabpanel" id="panel-desserts" aria-labelledby="tab-desserts" tabindex="0" hidden><div class="menu-grid" data-category="desserts">
+              <article class="menu-item" data-id="s1">
+                <h3>Watalappan</h3>
+                <span class="price">LKR 1,200</span>
+                <p>Jaggery and coconut custard with cashews</p>
+                <div class="item-foot">
+                  <span class="diet">Vegetarian</span>
+                  <div class="qty" role="group" aria-label="Quantity of Watalappan">
+                    <button type="button" data-change="-1" aria-label="Remove one Watalappan">&minus;</button>
+                    <output aria-live="polite" id="qty-s1">0</output>
+                    <button type="button" data-change="1" aria-label="Add one Watalappan">+</button>
+                  </div>
+                </div>
+              </article>
+              <article class="menu-item" data-id="s2">
+                <h3>Curd and treacle</h3>
+                <span class="price">LKR 1,000</span>
+                <p>Buffalo curd with kithul treacle</p>
+                <div class="item-foot">
+                  <span class="diet">Vegetarian</span>
+                  <div class="qty" role="group" aria-label="Quantity of Curd and treacle">
+                    <button type="button" data-change="-1" aria-label="Remove one Curd and treacle">&minus;</button>
+                    <output aria-live="polite" id="qty-s2">0</output>
+                    <button type="button" data-change="1" aria-label="Add one Curd and treacle">+</button>
+                  </div>
+                </div>
+              </article>
+              <article class="menu-item" data-id="s3">
+                <h3>Chocolate biscuit pudding</h3>
+                <span class="price">LKR 1,100</span>
+                <p>A Sri Lankan classic</p>
+                <div class="item-foot">
+                  <span class="diet">Vegetarian</span>
+                  <div class="qty" role="group" aria-label="Quantity of Chocolate biscuit pudding">
+                    <button type="button" data-change="-1" aria-label="Remove one Chocolate biscuit pudding">&minus;</button>
+                    <output aria-live="polite" id="qty-s3">0</output>
+                    <button type="button" data-change="1" aria-label="Add one Chocolate biscuit pudding">+</button>
+                  </div>
+                </div>
+              </article>
+            </div></section>
 
           <section role="tabpanel" id="panel-housekeeping" aria-labelledby="tab-housekeeping" tabindex="0" hidden>
             <form class="form card" id="housekeeping-form" novalidate>

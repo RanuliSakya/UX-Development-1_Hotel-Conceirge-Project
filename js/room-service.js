@@ -25,28 +25,14 @@ const MENU = [
 let cart = store.get("cart", {});
 
 /* ---------- Menu ---------- */
-function renderMenu() {
-  $$(".menu-grid").forEach((grid) => {
-    MENU.filter((item) => item.cat === grid.dataset.category).forEach((item) => {
-      const card = document.createElement("article");
-      card.className = "menu-item";
-      card.innerHTML = `
-        <h3>${item.name}</h3>
-        <span class="price">${formatLKR(item.price)}</span>
-        <p>${item.desc}</p>
-        <div class="item-foot">
-          <span class="diet">${item.diet}</span>
-          <div class="qty" role="group" aria-label="Quantity of ${item.name}">
-            <button type="button" data-change="-1" aria-label="Remove one ${item.name}">&minus;</button>
-            <output aria-live="polite" id="qty-${item.id}">0</output>
-            <button type="button" data-change="1" aria-label="Add one ${item.name}">+</button>
-          </div>
-        </div>`;
-      $$("button", card).forEach((btn) =>
-        btn.addEventListener("click", () => changeQty(item.id, Number(btn.dataset.change)))
-      );
-      grid.appendChild(card);
-    });
+// The menu cards are already in the HTML (generated from MENU at build time),
+// so the page doesn't jump when JavaScript loads. Here we only wire the buttons.
+function initMenu() {
+  $$(".menu-item[data-id]").forEach((card) => {
+    const id = card.dataset.id;
+    $$("button[data-change]", card).forEach((btn) =>
+      btn.addEventListener("click", () => changeQty(id, Number(btn.dataset.change)))
+    );
   });
 }
 
@@ -218,7 +204,7 @@ function renderHistory() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  renderMenu();
+  initMenu();
   renderCart();
   initCheckout();
   initHousekeeping();
