@@ -437,13 +437,16 @@ html[data-theme="dark"] .choice input:checked + span { background: var(--champag
 .stars label {
   font-size: 2rem;
   line-height: 1;
-  color: #b6bdcc;
+  color: var(--star-off);
   cursor: pointer;
   padding: 0 2px;
 }
 .stars input:checked ~ label,
 .stars label:hover,
-.stars label:hover ~ label { color: #b8913f; }
+.stars label:hover ~ label { color: var(--star-on); }
+/* Star colours meet 4.5:1 contrast in both themes */
+:root { --star-off: #5f6b85; --star-on: #7d6331; }
+html[data-theme="dark"] { --star-off: #b6bdcc; --star-on: #dcc79c; }
 .stars input:focus-visible + label { outline: 3px solid var(--focus); border-radius: 4px; }
 
 /* Tabs */
